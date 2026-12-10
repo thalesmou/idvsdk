@@ -10,7 +10,7 @@
 window.ThalesThinLib = (function () {
     "use strict";
 
-    const VERSION = "6.0.4";
+    const VERSION = "6.0.5";
     console.log("Loaded ThalesThinLib v: " + VERSION);
 
     //*** Image capture    
@@ -1390,15 +1390,6 @@ window.ThalesThinLib = (function () {
                                         liveDocCamera.ariaLabels.closeHelpButton = options.ui.extraAccessibilityTexts.closeHelpButton;
                                         liveDocCamera.ariaLabels.closeHelpIcon = options.ui.extraAccessibilityTexts.closeHelpButton; //seems unecessary to split with HelpIcon
                                     }
-                                    if (options.ui.extraAccessibilityTexts.helpAnimationGlare) {
-                                        liveDocCamera.ariaLabels.helpAnimationGlare = options.ui.extraAccessibilityTexts.helpAnimationGlare;
-                                    }
-                                    if (options.ui.extraAccessibilityTexts.helpAnimationBlur) {
-                                        liveDocCamera.ariaLabels.helpAnimationBlur = options.ui.extraAccessibilityTexts.helpAnimationBlur;
-                                    }
-                                    if (options.ui.extraAccessibilityTexts.helpAnimationTooFar) {
-                                        liveDocCamera.ariaLabels.helpAnimationTooFar = options.ui.extraAccessibilityTexts.helpAnimationTooFar;
-                                    }
                                     if (options.ui.extraAccessibilityTexts.helpSection) {
                                         liveDocCamera.ariaLabels.helpSection = options.ui.extraAccessibilityTexts.helpSection;
                                     }
@@ -1451,6 +1442,9 @@ window.ThalesThinLib = (function () {
                                     }
                                     if (options.ui.textsHelpSection.strugglingText) {
                                         liveDocCamera.textsHelpSection.strugglingText = options.ui.textsHelpSection.strugglingText;
+                                    }
+									if (options.ui.textsHelpSection.closeHelpAltText) {
+                                        liveDocCamera.textsHelpSection.closeHelpAltText = options.ui.textsHelpSection.closeHelpAltText;
                                     }
                                 }
                                 //Back button
@@ -1560,6 +1554,9 @@ window.ThalesThinLib = (function () {
                                         if (options.ui.photoCapturedText) {
                                             liveFaceCamera.accessibilityTexts.capturedPhotoText = options.ui.photoCapturedText;
                                         }
+										if (options.ui.holdStillText) {
+											liveFaceCamera.uiTexts.holdStillText = options.ui.holdStillText;
+										}
                                         if (options.ui.extraAccessibilityTexts) {
                                             if (!liveFaceCamera.ariaLabels) {
                                                 liveFaceCamera.ariaLabels = {};

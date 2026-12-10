@@ -1555,7 +1555,10 @@ window.ThalesThinLib = (function () {
                                             liveFaceCamera.accessibilityTexts.capturedPhotoText = options.ui.photoCapturedText;
                                         }
 										if (options.ui.holdStillText) {
-											liveFaceCamera.uiTexts.holdStillText = options.ui.holdStillText;
+											liveFaceCamera.accessibilityTexts.holdStillText = options.ui.holdStillText;
+										}
+										if (options.ui.autoCaptureHint) {
+											liveFaceCamera.uiTexts.autoCaptureHint = options.ui.autoCaptureHint;
 										}
                                         if (options.ui.extraAccessibilityTexts) {
                                             if (!liveFaceCamera.ariaLabels) {
